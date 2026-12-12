@@ -39,7 +39,7 @@ jobs:
     steps:
       - name: Create pre-release
         id: pre-release
-        uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 #v5.0.0
+        uses: googleapis/release-please-action@21a2b05a5faf3c5fea4996318c611f7d506ce848 #v5.0.1
         with:
           token: ${{ secrets.MAGENX_CI_GITHUB_TOKEN }}
           config-file: ${{ env.PRERELEASE_CONFIG }}
@@ -63,7 +63,7 @@ jobs:
       - name: Create release PR
         id: release
         if: ${{ always() }}
-        uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 #v5.0.0
+        uses: googleapis/release-please-action@21a2b05a5faf3c5fea4996318c611f7d506ce848 #v5.0.1
         with:
           token: ${{ secrets.MAGENX_CI_GITHUB_TOKEN }}
           config-file: ${{ env.RELEASE_CONFIG }}
